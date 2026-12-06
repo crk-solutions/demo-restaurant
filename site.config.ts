@@ -14,7 +14,7 @@ const siteConfig: SiteConfig = {
   type: "restaurant",
   name: "Spice Route Kitchen",
   tagline: "Charcoal BBQ, karahi & dum biryani in Bahadurabad",
-  url: "https://spice-route-kitchen.vercel.app",
+  url: "https://crk-demo-restaurant.vercel.app",
   locality: "Bahadurabad, Karachi",
 
   colors: {
