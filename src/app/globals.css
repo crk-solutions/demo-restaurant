@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Brand colours are injected from site.config.ts in layout.tsx as --brand-* variables. */
+@theme inline {
+  --color-primary: var(--brand-primary);
+  --color-primary-text: var(--brand-primary-text);
+  --color-accent: var(--brand-accent);
+  --color-bg: var(--brand-background);
+  --color-surface: var(--brand-surface);
+  --color-ink: var(--brand-text);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--brand-background);
+  color: var(--brand-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Warm ember glow used behind dark sections */
+.ember-glow {
+  background-image:
+    radial-gradient(60rem 30rem at 85% -10%, color-mix(in srgb, var(--brand-primary) 22%, transparent), transparent 70%),
+    radial-gradient(40rem 25rem at -10% 110%, color-mix(in srgb, var(--brand-accent) 12%, transparent), transparent 70%);
+}
+
+/* Thin gold rule with a diamond, used under eyebrows */
+.ornament {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.ornament::before,
+.ornament::after {
+  content: "";
+  height: 1px;
+  width: 2.25rem;
+  background: linear-gradient(90deg, transparent, var(--brand-accent));
+}
+.ornament::after {
+  transform: scaleX(-1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
