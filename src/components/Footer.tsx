@@ -63,7 +63,13 @@ export default function Footer() {
         <p>
           © {new Date().getFullYear()} {site.name}. All rights reserved.
         </p>
-        {site.credit && <p>Website by CRK Solutions</p>}
+        {site.credit && (
+          <p>
+            <a href="https://wa.me/923392766707" target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">
+              Website by CRK Solutions — 0339 2766707
+            </a>
+          </p>
+        )}
       </div>
     </footer>
   );

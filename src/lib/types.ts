@@ -161,6 +161,6 @@ export type SiteConfig = {
     contact: boolean;
   };
 
-  /** Show "Website by CRK Solutions" in the footer. */
+  /** Show "Website by CRK Solutions — 0339 2766707" (links to CRK WhatsApp) in the footer. */
   credit: boolean;
 };
